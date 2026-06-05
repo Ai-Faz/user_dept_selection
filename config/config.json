@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "department-user-picker-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/departmentUserPicker/DepartmentUserPickerWebPart.js",
+          "manifest": "./src/webparts/departmentUserPicker/DepartmentUserPickerWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DepartmentUserPickerWebPartStrings": "lib/webparts/departmentUserPicker/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}
